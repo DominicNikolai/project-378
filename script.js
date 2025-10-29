@@ -1,5 +1,5 @@
 window.onload = function () {
-  let canv, ctx; // canvas and context
+  let canv, ctx;
   let maxx, maxy;
   let dist;
   let nbx, nby, orgx, orgy;
