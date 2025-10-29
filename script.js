@@ -4,7 +4,7 @@ window.onload = function () {
   let dist;
   let nbx, nby, orgx, orgy;
   let grid;
-  let dxBez, dyBez; // pre-calculated bezier tangent dx and dy lengths
+  let dxBez, dyBez; 
   let paths;
   let extra = 0.3; // relative to dist, displacement on x and y respect to natural coordinates, to draw curves from
   let theta = 0; // in radians, with respect to a 45 dregrees line, direction of tangents of bezie curves
