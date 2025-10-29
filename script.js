@@ -1,4 +1,3 @@
-'use strict';
 window.onload = function () {
   let canv, ctx; // canvas and context
   let maxx, maxy;
