@@ -6,7 +6,7 @@ window.onload = function () {
   let grid;
   let dxBez, dyBez; 
   let paths;
-  let extra = 0.3; // relative to dist, displacement on x and y respect to natural coordinates, to draw curves from
+  let extra = 0.3;
   let theta = 0; // in radians, with respect to a 45 dregrees line, direction of tangents of bezie curves
   let lndir = 0.8; // relative to dist, length of bezier tangents
   let fhue = true;
